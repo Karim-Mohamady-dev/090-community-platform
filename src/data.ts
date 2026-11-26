@@ -1,0 +1,18 @@
+export type Topic = 'tech' | 'cooking' | 'design' | 'gardening' | 'photography'
+
+export interface Comment { id: string; author: string; body: string; at: string }
+export interface Post {
+  id: string; author: string; initials: string; topic: Topic; titleEn: string; titleAr: string
+  bodyEn: string; bodyAr: string; at: string; color: string
+  reactions: { like: number; heart: number; think: number }
+  comments: Comment[]
+}
+
+export const seedPosts: Post[] = [
+  { id: 'p1', author: 'Mona Farouk', initials: 'MF', topic: 'cooking', titleEn: 'The one pan dinner I keep coming back to', titleAr: 'عشاء الصينية الواحدة الذي أعود إليه دائماً', bodyEn: 'Chicken, potatoes and lemon in one tray. Forty minutes, one tray to wash, and the house smells like a proper Sunday dinner.', bodyAr: 'دجاج وبطاطس وليمون في صينية واحدة. أربعون دقيقة، وصينية واحدة للغسل، ورائحة المنزل كعشاء يوم أحد حقيقي.', at: '2026-11-21', color: '#b45309', reactions: { like: 47, heart: 23, think: 5 }, comments: [{ id: 'c1', author: 'Karim Adel', body: 'Tried it last night. The lemon really does the work.', at: '2026-11-21' }] },
+  { id: 'p2', author: 'Youssef Hany', initials: 'YH', topic: 'tech', titleEn: 'A small app I built to track my reading', titleAr: 'تطبيق صغير بنيته لتتبع قراءتي', bodyEn: 'No accounts, no sync, just a list and a progress bar. Sometimes the simplest tool is the one you actually open.', bodyAr: 'بدون حسابات وبدون مزامنة، مجرد قائمة وشريط تقدم. أحياناً أبسط أداة هي التي تفتحها فعلاً.', at: '2026-11-20', color: '#1d4ed8', reactions: { like: 38, heart: 11, think: 19 }, comments: [] },
+  { id: 'p3', author: 'Sara Mansour', initials: 'SM', topic: 'design', titleEn: 'Why I stopped using pure black in my layouts', titleAr: 'لماذا توقفت عن استخدام الأسود الخالص في تصاميمي', bodyEn: 'A very dark grey reads softer on screens and keeps text readable in bright light. Small change, big difference.', bodyAr: 'الرمادي الداكن جداً يبدو أنعم على الشاشات ويحافظ على وضوح النص في الضوء الساطع. تغيير صغير وفرق كبير.', at: '2026-11-19', color: '#be185d', reactions: { like: 52, heart: 17, think: 8 }, comments: [{ id: 'c2', author: 'Maya Khoury', body: 'Switched last month and my eyes thanked me.', at: '2026-11-19' }] },
+  { id: 'p4', author: 'Nour El Din', initials: 'NE', topic: 'gardening', titleEn: 'Basil on a windowsill, week three', titleAr: 'الريحان على حافة النافذة، الأسبوع الثالث', bodyEn: 'Six hours of sun and a careful hand with water. The leaves finally smell like the market stall.', bodyAr: 'ست ساعات من الشمس ويد حذرة مع الماء. أخيراً أصبحت رائحة الأوراق ككشك السوق.', at: '2026-11-18', color: '#15803d', reactions: { like: 29, heart: 31, think: 2 }, comments: [] },
+  { id: 'p5', author: 'Karim Adel', initials: 'KA', topic: 'photography', titleEn: 'Golden hour is only twenty minutes long', titleAr: 'الساعة الذهبية عشرون دقيقة فقط', bodyEn: 'I plan the shot before I leave the house now. The light does not wait, and neither should the tripod.', bodyAr: 'أخطط للقطة قبل مغادرة المنزل الآن. الضوء لا ينتظر، وكذلك الحامل الثلاثي.', at: '2026-11-17', color: '#0f766e', reactions: { like: 44, heart: 26, think: 7 }, comments: [] },
+  { id: 'p6', author: 'Hana Salem', initials: 'HS', topic: 'cooking', titleEn: 'What I learned from a failed sourdough', titleAr: 'ما تعلمته من خبز عجين مخمر فاشل', bodyEn: 'The starter was fine. My patience was not. Next loaf gets a full night, no shortcuts.', bodyAr: 'الخميرة كانت بخير. صبري لم يكن كذلك. الرغيف التالي يحصل على ليلة كاملة، بدون اختصارات.', at: '2026-11-16', color: '#9a3412', reactions: { like: 33, heart: 14, think: 12 }, comments: [] },
+]
