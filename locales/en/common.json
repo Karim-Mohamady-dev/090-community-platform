@@ -1,1 +1,51 @@
-{"app":{"name":"CircleTalk","tagline":"Talk about what you care about"},"common":{"cancel":"Cancel","close":"Close","delete":"Delete","demo":"Demo data","edit":"Edit","hide":"Hide","save":"Save"},"composer":{"errEmpty":"Write something before posting.","errTitle":"Add a title for your post.","placeholder":"Share something with the community","post":"Post","title":"Post title","topic":"Topic"},"faq":{"a1":"No. This is a demo. Posts and comments live only in your browser.","a2":"Open a post and use the comment box. Comments are saved in your browser.","a3":"Use the hide or delete button on a post. Hidden posts stay saved but are not shown.","q1":"Is this a real community?","q2":"How do I comment?","q3":"How do I moderate a post?","title":"Questions"},"footer":{"note":"Demo project. All posts, people and topics are fictional.","privacy":"Privacy","terms":"Terms"},"hero":{"cta":"Browse topics","ctaSecondary":"How it works","proof":"Demo community with sample posts","subtitle":"Follow topics, read posts, react, comment and help keep the space friendly with simple moderation tools.","title":"Talk about what you care about"},"how":{"s1d":"Pick a topic you follow and see its latest posts.","s1t":"Choose a topic","s2d":"Write a post or add a comment to join the thread.","s2t":"Join the conversation","s3d":"Hide or remove posts that break the house rules.","s3t":"Keep it friendly","title":"How it works"},"nav":{"faq":"FAQ","how":"How it works","new":"New post","topics":"Topics"},"post":{"comments":"comments","hidden":"This post is hidden.","hidePost":"Hide post","like":"Like","liked":"Liked","react":"React","replies":"replies","reply":"Reply","showHidden":"Show hidden posts","writeComment":"Write a comment","yourName":"Your name"},"reactions":{"heart":"Love","like":"Like","think":"Interesting"},"search":{"clear":"Clear search","noResults":"No posts match your search","noResultsHint":"Try a different word or topic.","placeholder":"Search posts","results":"posts found"},"tagline":"A good thread is a small room where people actually listen.","topics":{"all":"All topics","cooking":"Cooking","design":"Design","gardening":"Gardening","photography":"Photography","tech":"Tech","title":"Topics"}}
+{
+  "meta": {"title": "Hayy — The neighbourhood, minus the noise", "description": "Hayy is a members-only app for one neighbourhood at a time: recommendations, lost keys, a plumber who actually answers, and events on your street."},
+  "nav": {"product": "Feed", "features": "Why Hayy", "how": "For streets", "pricing": "Pricing", "faq": "FAQ", "cta": "Join your street", "menu": "Menu", "close": "Close", "skip": "Skip to content", "lang": "العربية"},
+  "hero": {"eyebrow": "Neighbourhood app", "title": "The neighbourhood, minus the noise", "subtitle": "One app for one neighbourhood at a time. Ask for a plumber, give away a bookshelf, hear about the water cut before it happens. Verified residents only.", "proof": "Verified address to join · One neighbourhood per account · No ads", "trust": "18,400 residents across 26 neighbourhoods", "photoAlt": "Neighbours talking outside a building entrance", "caption": "El Korba, Heliopolis, 2,140 members"},
+  "feed": {"label": "El Korba · today", "threads": [
+    {"title": "Water cut on Baghdad Street tomorrow 9–2", "meta": "Rania F. · 12 min · 34 replies", "tag": "Alert"},
+    {"title": "Anyone have a plumber who answers on Fridays?", "meta": "Omar S. · 48 min · 9 replies", "tag": "Recommendation"},
+    {"title": "Free bookshelf, third floor, no lift", "meta": "Hana M. · 2 hrs · 6 replies", "tag": "Free"},
+    {"title": "Saturday market moved to the church garden", "meta": "El Korba committee · 5 hrs · 21 replies", "tag": "Event"}
+  ]},
+  "stats": {"items": [{"value": "26", "label": "neighbourhoods, one at a time"}, {"value": "92%", "label": "of questions get a reply in a day"}, {"value": "18,400", "label": "verified residents"}, {"value": "0", "label": "ads or sponsored posts"}], "note": "Membership is per household and checked against an address."},
+  "problem": {"eyebrow": "Why not the big groups", "title": "The group has 40,000 strangers", "text": "A city-wide Facebook group cannot tell you whether the plumber is two streets away or an hour across Cairo, and nobody knows who is actually a resident.", "items": [
+    {"title": "Your street, not the city", "text": "Each neighbourhood is its own space with its own moderators. You see posts from people within a fifteen-minute walk."},
+    {"title": "Verified residents", "text": "A utility bill or a landlord's note gets you in. One household, one account, and the address stays private."},
+    {"title": "Moderated by neighbours", "text": "Three elected moderators per area, with a published removal log. Spam and resale ads are removed the same day."}
+  ]},
+  "features": {"eyebrow": "What it is for", "title": "The five things people actually post", "items": [
+    {"title": "Recommendations that travel", "text": "A plumber, a dentist, a good mechanic, with the reply that says how far away they are."},
+    {"title": "Alerts before the tap runs dry", "text": "Water cuts, road works and power outages posted by residents and the local committee."},
+    {"title": "Giving things away", "text": "Furniture, books, kids' clothes. Free only, no selling, no haggling in the comments."},
+    {"title": "Lost and found", "text": "Keys, cats, phones. Posts pin to the top of the feed for 48 hours."},
+    {"title": "Street events", "text": "The Saturday market, a clean-up morning, a building meeting, with a headcount."},
+    {"title": "A quiet feed", "text": "One digest a day if you want it, and no notifications after 10pm unless it is an alert."}
+  ]},
+  "steps": {"eyebrow": "For streets", "title": "Open a neighbourhood in a week", "items": [
+    {"title": "Check the address", "text": "A bill, a lease or a landlord's note. Verification takes under a day and the document is deleted after."},
+    {"title": "Meet the moderators", "text": "Three residents elected by the first 200 members, with a public log of what they remove."},
+    {"title": "Post the first alert", "text": "Most areas start with a water cut or a street clean-up. The feed fills from there."}
+  ]},
+  "social": {"eyebrow": "Residents", "title": "What people say after a month", "items": [
+    {"quote": "I found a plumber two streets away in eleven minutes. He was at the door before the group admin approved my post in the old group.", "name": "Omar Sabry", "role": "El Korba, Heliopolis", "avatar": "avatar-1.jpg"},
+    {"quote": "We gave away a whole flat's worth of furniture in one weekend. Nobody asked for a discount, because selling is not allowed.", "name": "Hana Mostafa", "role": "Maadi", "avatar": "avatar-2.jpg"},
+    {"quote": "The water alert came at 8:40 for a 9:00 cut. We filled the buckets. That is the whole product, really.", "name": "Rania Fouad", "role": "Zamalek", "avatar": "avatar-3.jpg"}
+  ]},
+  "pricing": {"eyebrow": "Pricing", "title": "Free for residents", "subtitle": "Local businesses pay for a verified listing, and that is the only money in the app.", "monthly": "Residents", "yearly": "Local business", "yearlyNote": "Yearly", "note": "Prices in EGP. No ads in the feed, ever.", "popular": "Most residents", "tiers": [
+    {"name": "Resident", "desc": "One household", "priceMonthly": "Free", "priceYearly": "Free", "period": "forever", "features": ["Verified feed", "Alerts", "Give away posts", "Daily digest"], "cta": "Join your street"},
+    {"name": "Local business", "desc": "A verified listing nearby", "priceMonthly": "EGP 250", "priceYearly": "EGP 2,500", "period": "per month", "features": ["Verified listing", "One neighbourhood", "Reply to recommendations", "No promoted posts"], "cta": "List your business"},
+    {"name": "Buildings", "desc": "For a whole building", "priceMonthly": "EGP 600", "priceYearly": "EGP 6,000", "period": "per month", "features": ["Building-only channel", "Committee tools", "Notice board", "Maintenance log"], "cta": "Talk to us"}
+  ]},
+  "faq": {"eyebrow": "FAQ", "title": "Before you join", "items": [
+    {"q": "How do you verify I live here?", "a": "A utility bill, a lease or a note from your landlord, uploaded once. The document is deleted after review and only the address is kept."},
+    {"q": "Can I join two neighbourhoods?", "a": "One per account. If you move, the old one stays read-only for 30 days and then closes."},
+    {"q": "Is my address visible?", "a": "No. Other residents see your name, your street and the building number only if you post it yourself."},
+    {"q": "What gets removed?", "a": "Selling, political campaigns, and anything that names a private person. The removal log is public in each neighbourhood."}
+  ]},
+  "final": {"title": "Join the street you actually live on", "text": "Verify your address, meet your moderators, and post the first question.", "cta": "Join your street", "note": "Free for residents · Verified members · No ads", "photoAlt": "A resident posting on a phone outside a corner shop"},
+  "form": {"label": "Email", "placeholder": "you@email.com", "button": "Join your street", "errorRequired": "Enter your email to continue.", "errorEmail": "That address does not look right. Check it and try again.", "success": "Thanks. Your verification link is on the way.", "privacyNote": "We use your email only to verify your address."},
+  "footer": {"tagline": "One neighbourhood at a time, for verified residents.", "product": "Product", "company": "Company", "privacy": "Privacy policy", "terms": "Terms of service", "rights": "All rights reserved.", "privacyText": "This is a demo privacy notice. Hayy keeps only your verified address and deletes the document used to check it.", "termsText": "This is a demo terms notice. Residents join free; local businesses pay for a verified listing."},
+  "cookie": {"text": "We use cookies to remember your language and keep you signed in.", "accept": "Accept", "decline": "Decline"},
+  "misc": {"demo": "Demo data", "backTop": "Back to top"}
+}
